@@ -44,6 +44,7 @@ export default function Contact() {
           <div className="contact-info">
             <div className="glass-card contact-info-card">
               <h3>Reach Us</h3>
+              
 
               <div className="contact-item">
                 <div className="contact-item-icon"><FiMail /></div>
@@ -79,19 +80,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="glass-card contact-hours-card">
-              <h4>Office Hours</h4>
-              {[
-                { day: 'Mon — Fri', hours: '10:00 AM – 5:00 PM' },
-                { day: 'Saturday', hours: '10:00 AM – 2:00 PM' },
-                { day: 'Sunday', hours: 'Closed' },
-              ].map(({ day, hours }) => (
-                <div className="hours-row" key={day}>
-                  <span>{day}</span>
-                  <span style={{ color: hours === 'Closed' ? 'var(--pink)' : 'var(--cyan)' }}>{hours}</span>
-                </div>
-              ))}
-            </div>
+            
           </div>
 
           {/* Form */}

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
-import { FiMenu, FiX, FiZap, FiHome, FiInfo, FiCalendar, FiMail, FiUserPlus } from 'react-icons/fi'
+import { FiMenu, FiUsers ,FiX, FiZap, FiHome, FiInfo, FiCalendar, FiMail, FiUserPlus } from 'react-icons/fi'
 import './Navbar.css'
 
 const navItems = [
@@ -8,6 +8,7 @@ const navItems = [
   { path: '/about', label: 'About', icon: <FiInfo /> },
   { path: '/events', label: 'Events', icon: <FiCalendar /> },
   { path: '/contact', label: 'Contact', icon: <FiMail /> },
+  { path: '/team', label: 'Team', icon: <FiUsers  /> },
 ]
 
 export default function Navbar() {
@@ -30,10 +31,14 @@ export default function Navbar() {
     <>
       <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
         <div className="navbar-inner">
-          <Link to="/" className="nav-logo" onClick={() => setMenuOpen(false)}>
-            <div className="nav-logo-icon">IoT</div>
-            <span className="nav-logo-text">NEXT<span>-IoT</span></span>
-          </Link>
+         <Link to="/" className="nav-logo" onClick={() => setMenuOpen(false)}>
+  <div className="nav-logo-icon">
+    <img src="/nexiotLogo.jpg" alt="Nex IoT Logo" />
+  </div>
+  <span className="nav-logo-text">
+    NEXT<span>-IoT</span>
+  </span>
+</Link>
 
           <ul className="nav-links">
             {navItems.map(({ path, label, icon }) => (

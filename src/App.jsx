@@ -11,6 +11,7 @@ import Register from './Pages/Register/Register.jsx'
 import Success from './Pages/Success/Success.jsx'
 import Contact from './Pages/Contact/Contact.jsx'
 import Admin from './Pages/Admin/Admin.jsx'
+import Team from './Pages/Team/Team.jsx'
 import { getToken } from './services/authService.js'
 
 function ProtectedRoute({ children }) {
@@ -60,6 +61,7 @@ export default function App() {
                   <Route path="/register" element={<Register />} />
                   <Route path="/success" element={<Success />} />
                   <Route path="/contact" element={<Contact />} />
+                  <Route path="/team" element={<Team />} />
                   <Route path="*" element={<Navigate to="/" />} />
                 </Routes>
               </main>

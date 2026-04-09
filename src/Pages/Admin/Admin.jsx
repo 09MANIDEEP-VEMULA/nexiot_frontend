@@ -14,9 +14,6 @@ import {
 import AdminSidebar from '../../components/AdminSidebar/AdminSidebar.jsx'
 import './Admin.css'
 
-// ===========================
-// ADMIN LOGIN
-// ===========================
 function AdminLogin() {
   const navigate = useNavigate()
   const [form, setForm] = useState({ username: '', password: '' })
@@ -95,9 +92,7 @@ function AdminLogin() {
   )
 }
 
-// ===========================
-// DASHBOARD
-// ===========================
+
 const MOCK_STATS = {
   totalMembers: 248,
   pendingApprovals: 12,
@@ -187,9 +182,7 @@ function Dashboard() {
   )
 }
 
-// ===========================
-// REGISTRATIONS
-// ===========================
+
 const MOCK_REGS = [
   { id: 1, fullName: 'Aditya Kumar', rollNumber: '22B01A0501', branch: 'CSE', year: '3rd Year', email: 'aditya@cbit.ac.in', phone: '9876543210', status: 'pending', createdAt: '2025-08-01' },
   { id: 2, fullName: 'Priya Reddy', rollNumber: '22B01A0423', branch: 'ECE', year: '3rd Year', email: 'priya@cbit.ac.in', phone: '9876543211', status: 'approved', createdAt: '2025-08-02' },
@@ -648,9 +641,7 @@ function AdminProtected() {
   )
 }
 
-// ===========================
-// ADMIN ROOT
-// ===========================
+
 export default function Admin() {
   return (
     <Routes>
