@@ -269,7 +269,7 @@ export default function Home() {
             </div>
 
             <h1 className="hero-title">
-              <span className="ht-1">Next-IoT</span>
+              <span className="ht-1">Nex-IoT</span>
               <span className="ht-2">CBIT</span>
             </h1>
 

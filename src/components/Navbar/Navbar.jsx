@@ -36,7 +36,7 @@ export default function Navbar() {
     <img src="/nexiotLogo.jpg" alt="Nex IoT Logo" />
   </div>
   <span className="nav-logo-text">
-    NEXT<span>-IoT</span>
+    NEX<span>-IoT</span>
   </span>
 </Link>
 

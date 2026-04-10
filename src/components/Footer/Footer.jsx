@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <div className="footer-brand-logo">
               <div className="footer-brand-icon">IoT</div>
-              <span className="footer-brand-name">NEXT<span>-IoT</span></span>
+              <span className="footer-brand-name">NEX<span>-IoT</span></span>
             </div>
             <p className="footer-tagline">
               Build the Future with IoT — A student-led tech club at CBIT, Hyderabad, driving innovation in embedded systems and connected devices.
